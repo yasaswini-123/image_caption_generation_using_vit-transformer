@@ -1,0 +1,22 @@
+# Deep Learning
+torch
+torchvision
+
+# Web Application
+streamlit
+
+# Image Processing
+Pillow
+
+# Data Processing
+numpy
+pandas
+
+# Visualization
+matplotlib
+
+# Machine Learning Utilities
+scikit-learn
+
+# Evaluation Metrics
+nltk
